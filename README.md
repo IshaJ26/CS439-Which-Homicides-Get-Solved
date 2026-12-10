@@ -1,7 +1,8 @@
 # Which Homicides Get Solved?
 ## Modeling and Auditing Case Clearance Across the United States
 
-**CS 439: Introduction to Data Science | Rutgers University | Fall 2026**  
+**CS 439: Introduction to Data Science | Rutgers University | Fall 2026**
+**Link to the dataset and video: https://drive.google.com/drive/folders/1d-1FVRwQCJUqPI7DdA2aCr2mSkJIduyN?usp=sharing**
 **Authors:** Isha Jain, Reeya Singh, Shrika Yeddula
 
 ## 1. Project overview
