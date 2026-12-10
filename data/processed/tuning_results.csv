@@ -1,0 +1,4 @@
+Model,CV AUC default,CV AUC tuned,Used,Best settings,Test AUC default,Test AUC tuned
+Logistic Regression,0.7506965814198177,0.7506965814198177,default,{'model__C': 1},0.7407456734491419,0.7407456734491419
+Random Forest,0.7879621637109845,0.7899088136479095,tuned,"{'model__min_samples_leaf': 3, 'model__max_features': 'sqrt', 'model__max_depth': 20}",0.7607338898926754,0.7609365938219343
+Gradient Boosting,0.7949278441077139,0.7965565529163686,tuned,"{'model__min_samples_leaf': 20, 'model__max_leaf_nodes': 63, 'model__max_iter': 400, 'model__learning_rate': 0.03, 'model__l2_regularization': 0.1}",0.7660456287031003,0.7670430935262993

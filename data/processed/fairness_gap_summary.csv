@@ -1,0 +1,19 @@
+attribute,condition,measure,highest group,highest,lowest group,lowest,gap
+victim race,With victim race,false_positive_rate,Native American/Alaska Native,0.972,Black,0.449,0.524
+victim race,With victim race,false_negative_rate,Black,0.204,Native American/Alaska Native,0.017,0.186
+victim race,With victim race,predicted_clearance,Native American/Alaska Native,0.981,Black,0.656,0.325
+victim race,Without victim race,false_positive_rate,Native American/Alaska Native,0.917,Black,0.497,0.42
+victim race,Without victim race,false_negative_rate,Black,0.183,Native American/Alaska Native,0.023,0.159
+victim race,Without victim race,predicted_clearance,Native American/Alaska Native,0.966,Black,0.688,0.278
+victim race,Without race and proxies,false_positive_rate,Native American/Alaska Native,0.944,Black,0.506,0.438
+victim race,Without race and proxies,false_negative_rate,Black,0.174,Native American/Alaska Native,0.035,0.139
+victim race,Without race and proxies,predicted_clearance,Native American/Alaska Native,0.962,Black,0.697,0.264
+victim sex,With victim race,false_positive_rate,Female,0.873,Male,0.504,0.369
+victim sex,With victim race,false_negative_rate,Male,0.151,Female,0.022,0.128
+victim sex,With victim race,predicted_clearance,Female,0.96,Male,0.729,0.232
+victim sex,Without victim race,false_positive_rate,Female,0.901,Male,0.522,0.379
+victim sex,Without victim race,false_negative_rate,Male,0.154,Female,0.023,0.132
+victim sex,Without victim race,predicted_clearance,Female,0.965,Male,0.733,0.232
+victim sex,Without race and proxies,false_positive_rate,Female,0.898,Male,0.534,0.364
+victim sex,Without race and proxies,false_negative_rate,Male,0.147,Female,0.022,0.125
+victim sex,Without race and proxies,predicted_clearance,Female,0.965,Male,0.741,0.223

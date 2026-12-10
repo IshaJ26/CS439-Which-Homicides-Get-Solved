@@ -1,0 +1,5 @@
+Run,Feature Set,Validation,Accuracy,F1,ROC-AUC
+Baseline 1: Majority Class,None / State Only,Stratified 5-Fold CV,0.6969,0.8214,0.5
+Baseline 1: Majority Class,None / State Only,Temporal (2010-12 -> 2013-14),0.6898,0.8164,0.5
+Baseline 2: State-Only Logistic Regression,None / State Only,Stratified 5-Fold CV,0.7068,0.8235,0.6561
+Baseline 2: State-Only Logistic Regression,None / State Only,Temporal (2010-12 -> 2013-14),0.6989,0.8183,0.6473

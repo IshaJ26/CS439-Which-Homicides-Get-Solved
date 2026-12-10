@@ -1,0 +1,6 @@
+Fold,Test Observations,Held-Out States,Accuracy,ROC-AUC
+1,14449,"California, Colorado, Delaware, Kentucky, Nebraska, New Hampshire, New Mexico, South Dakota, Virginia",0.6756868987473181,0.7116492511310497
+2,14433,"Arkansas, Hawaii, Iowa, Kansas, North Carolina, South Carolina, Tennessee, Texas, Vermont, West Virginia",0.7593016004988568,0.6531085322355373
+3,14438,"Alabama, Arizona, Connecticut, Florida, Louisiana, Missouri, Rhode Island, Utah, Washington, Wisconsin, Wyoming",0.7196287574456296,0.7167966607964289
+4,14407,"District of Columbia, Georgia, Idaho, Illinois, Indiana, Maine, Maryland, Massachusetts, Minnesota, New York",0.6587769834108419,0.7307026729556916
+5,14443,"Alaska, Michigan, Mississippi, Montana, Nevada, New Jersey, North Dakota, Ohio, Oklahoma, Oregon, Pennsylvania",0.7272034895797272,0.7298265955072429
