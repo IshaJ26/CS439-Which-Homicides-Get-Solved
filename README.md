@@ -7,6 +7,7 @@
 
 **Authors:** Isha Jain, Reeya Singh, Shrika Yeddula
 
+
 ## 1. Project overview
 
 This project examines how incident characteristics, law enforcement agency caseloads, and community characteristics relate to homicide clearance. We integrate homicide records with American Community Survey (ACS) data and compare logistic regression, random forest, and histogram-based gradient boosting classifiers.
